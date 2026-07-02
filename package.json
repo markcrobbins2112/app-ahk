@@ -1,0 +1,32 @@
+{
+  "name": "app-ahk",
+	"displayName": "Application AutoHotkey",
+	"publisher": "markcrobbins",
+  "author": "markcrobbins",
+  "version": "0.0.1",
+  "description": "AutoHotkey v2",
+  "icon": "icon.jpg",
+  "license": "MIT",
+  "keywords": [
+    "ahk",
+    "auto",
+    "hotkey",
+    "manager"
+  ],
+  "main": "app-ahk-hello.ahk",
+  "scripts": {
+    "start": "cmd /c \"\"C:\\Program Files\\AutoHotkey\\UX\\AutoHotkeyUX.exe\" \"C:\\Program Files\\AutoHotkey\\UX\\launcher.ahk\" \"app-ahk-hello.ahk\"\"",
+    "start:uia": "cmd /c \"\"C:\\Program Files\\AutoHotkey\\UX\\AutoHotkeyUX.exe\" \"C:\\Program Files\\AutoHotkey\\UX\\launcher.ahk\" /runwith UIA \"app-ahk-hello.ahk\"\"",
+    "restart": "npm run start",
+    "compile": "\"C:\\Program Files\\AutoHotkey\\Compiler\\Ahk2Exe.exe\" /in \"app-ahk-hello.ahk\" /out \"dist\\AppAhkHello.exe\"",
+    "compile:gui": "\"C:\\Program Files\\AutoHotkey\\Compiler\\Ahk2Exe.exe\" /gui /in \"app-ahk-hello.ahk\""
+  },  
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/markcrobbins2112/app-ahk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/markcrobbins2112/app-ahk/issues"
+  },
+  "homepage": "https://github.com/markcrobbins2112/app-ahk#readme"
+}
