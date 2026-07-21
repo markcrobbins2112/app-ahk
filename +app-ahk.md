@@ -9,9 +9,8 @@ status: plan🌐
 lang: ahk
 target: ahk
 tags:
-  - tt
-  - ttt
-  - eee
+  - tag1
+  - www
 ---
 
 # +app-ahk
